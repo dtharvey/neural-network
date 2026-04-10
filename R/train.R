@@ -1,6 +1,6 @@
 # r code to train a neural network using feed-forward and backpropagation; code is for the xor problem using a [2,2,1] network; training can use a single sample multiple times or it can use the four possible training samples
 
-  # define function to train the network
+  # define function to train the network; training_samples
 train = function(training_samples = 1, eta = 0.01, epochs = 1000){
   
   # set the bias values
@@ -115,10 +115,10 @@ train = function(training_samples = 1, eta = 0.01, epochs = 1000){
   E_epoch = rep(0, epochs)
   for(e in 1:epochs){
     # Get the indices for this epoch
-    start_idx = (e - 1) * training_samples + 1
-    end_idx = e * training_samples
+    start_index = (e - 1) * training_samples + 1
+    end_index = e * training_samples
     # Average the error across all samples in this epoch
-    E_epoch[e] = mean(E[start_idx:end_idx])
+    E_epoch[e] = mean(E[start_index:end_index])
   }
   
   out = list(w11 = w11, w12 = w12, w21 = w21, w22 = w22,
