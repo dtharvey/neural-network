@@ -1,20 +1,20 @@
 
 
 
-<p>The table on the upper right is the truth table for the XOR
-(exclusive or) logic gate, which takes two inputs and produces a single
-output. Values of 1 are read as true and values of <span class="math inline">\(0\)</span> are read as false. The template below
-the table is a neural network used to model the behavior of the XOR
-logic gate; it has two inputs, two nodes in a hidden layer, two bias
-terms, and a single output. Weights connect nodes and bias terms to each
-other; thus, <span class="math inline">\(W_{2,1}\)</span> is the weight
-between <span class="math inline">\(I_2\)</span> and <span class="math inline">\(H_1\)</span>, <span class="math inline">\(V_{2,1}\)</span> is the weight between <span class="math inline">\(H_2\)</span> and <span class="math inline">\(O_1\)</span>, and <span class="math inline">\(U_{1,2}\)</span> is the weight between <span class="math inline">\(B_1\)</span> and <span class="math inline">\(H_2\)</span>.</p>
+<p>The table on the upper right is the truth table for an XOR (exclusive
+or) logic gate, which takes two inputs and produces a single output.
+Values of 1 are read as true and values of <span class="math inline">\(0\)</span> are read as false. The template below
+the table is a neural network that models the behavior of the XOR logic
+gate; it has two inputs, two nodes in a hidden layer, two bias terms,
+and a single output. Weights connect nodes and bias terms to each other;
+thus, <span class="math inline">\(W_{2,1}\)</span> is the weight between
+<span class="math inline">\(I_2\)</span> and <span class="math inline">\(H_1\)</span>, <span class="math inline">\(V_{2,1}\)</span> is the weight between <span class="math inline">\(H_2\)</span> and <span class="math inline">\(O_1\)</span>, and <span class="math inline">\(U_{1,2}\)</span> is the weight between <span class="math inline">\(B_1\)</span> and <span class="math inline">\(H_2\)</span>.</p>
 <p><strong>Exercise 1</strong>. The XOR logic gate seems simple but is
-difficult to model. Plot the four pairs of inputs placing Input 1 on the
-x-axis and Input 2 on the y-axis, and use a circle for an output of 1
-and a square for an output of 0. Using your plot, show that you cannot
-separate the two outputs from each other using a single straight
-line.</p>
+difficult to model. The plot to the right of the table shows the four
+elements to the truth table with Input 1 on the x-axis and Input 2 on
+the y-axis and using a circle for an output of 1 and a square for an
+output of 0. Using this plot, explain why you cannot separate the two
+outputs from each other using a single straight line.</p>
 <p><strong>Exercise 2</strong>. Use the radio button to display one
 possible initial state for the network. Weights are drawn from a random
 uniform distribution with limits of <span class="math inline">\(\frac{\pm 1}{\sqrt{n}}\)</span>, where <span class="math inline">\(n\)</span> is the number of weights that

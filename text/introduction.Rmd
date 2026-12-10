@@ -5,11 +5,11 @@ output: html_fragment
 
 #### What is a Neural Network?
 
-$\require{mhchem}$The figure on the upper right is a schematic of a small neural network that accepts two inputs, perhaps pH and temperature, and returns a single output, perhaps %yield. In between the inputs and the output are two bias terms and a hidden layer with two nodes. Weights---shown as arrows---connect nodes in the hidden layer to the nodes in the input and output layers (including the bias terms). A neural network is trained by presenting it with samples that have known inputs and outputs and adjusting the weights until the difference between the known and predicted outputs is sufficiently small. Once trained, the network is used to predict the outcome of new samples that it hasn't yet seen. 
+$\require{mhchem}$The figure on the upper right is a small neural network that accepts two inputs, perhaps pH and temperature, and returns a single output, perhaps %yield. In between the inputs and the output are two bias terms and a hidden layer with two nodes. Weights---shown as arrows---connect nodes in the hidden layer to the nodes in the layer immediately above the hidden layer (the input layer) and immediately below the hidden layer (the output layer). A neural network is trained by presenting it with samples that have known inputs and outputs and adjusting the weights until the difference between the known and the predicted outputs is sufficiently small. Once trained, the network is used to predict the outcome of new samples that it hasn't yet seen. 
 
 #### What Does it Mean to Feed--Forward and to Backpropagate?
 
-Training a neural network occurs in two ways: feeding--forward inputs and backpropagating errors. Feeding--forward means information flows from inputs to outputs. The difference between the output and its expected value is an error. To improve the neural network's capabilities, this error is used to adjust all of the network's weights, working in the reverse direction, a process called backpropagation.
+Training a neural network occurs in two ways: by feeding--forward inputs and by backpropagating errors. Feeding--forward means information flows from inputs to outputs. The difference between the output and its expected value is an error. To improve the neural network's capabilities, this error is used to adjust all of the network's weights, working in the reverse direction---from outputs to inputs---a process called backpropagation.
 
 #### How Do We Model a Neuron?
 

@@ -1,14 +1,15 @@
 
 
 
-<p>A training sample provides a set of inputs and their corresponding
-expected, or target result. The difference between the target, <span class="math inline">\(t\)</span>, and the output of the feed forward
-process, <span class="math inline">\(O_1\)</span>, is an error, <span class="math inline">\(E\)</span>. The goal of backpropogation is to use
+<p>To train a neural network we use training samples that provide a set
+of inputs and their corresponding expected, or target result. The
+difference between the target, <span class="math inline">\(t\)</span>,
+and the output of the feed-forward process, <span class="math inline">\(O_1\)</span>, is an error, <span class="math inline">\(E\)</span>. The goal of backpropogation is to use
 that error to adjust all of the neural network’s weights in a way that
 minimizes the difference between <span class="math inline">\(t\)</span>
 and <span class="math inline">\(O_1\)</span>.</p>
 <p><strong>Exercise 1</strong>. There are several ways to report error
-after feeding-forward: the error function, <span class="math inline">\(E\)</span>, used here is <span class="math inline">\(E = \frac{1}{2}(t - O_1)^2\)</span>. Using the
+after feeding-forward: the error function, <span class="math inline">\(E\)</span>, used here is <span class="math display">\[E = \frac{1}{2}(t - O_1)^2\]</span> Using the
 first row of the XOR logic gate’s truth table—inputs of <span class="math inline">\(I_1 = 1.00\)</span> and <span class="math inline">\(I_2 = 0.00\)</span>, and a target of <span class="math inline">\(t = 1.00\)</span>—and the results accessible using
 the after feed-forward radio button, calculate the value of <span class="math inline">\(E\)</span>.</p>
 <p><strong>Exercise 2</strong>. In backpropogation, the error at the

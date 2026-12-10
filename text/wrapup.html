@@ -3,7 +3,7 @@
 
 <div id="overtraining-and-undertraining" class="section level4">
 <h4>Overtraining and Undertraining</h4>
-<p>The figure on the upper right shows the progress of training our XOR
+<p>The figure on the upper right shows the progress of training the XOR
 neural network using one training sample (the first row of the XOR logic
 gate’s truth table), <span class="math inline">\(\eta = 0.1\)</span>,
 and <span class="math inline">\(4,000\)</span> epochs. The error shows a
@@ -17,16 +17,17 @@ which the network “learns” that all outputs return a value of 1. Network
 designs that include more layers and nodes than needed, that lack
 diversity in the features of the training samples, and that train for
 too long may lead to overtraining.</p>
-<p>The figure in the middle shows the progress of training our XOR
+<p>The figure in the middle shows the progress of training the XOR
 neural network using four training samples, <span class="math inline">\(\eta = 0.1\)</span>, and <span class="math inline">\(10,000\)</span> epochs. The blue trace shows the
 error after each individual training sample is processed and the red
 trace smooths the errors by reporting the average error for each epoch.
 During the first <span class="math inline">\(10,000\)</span> epochs the
 red trace shows little change in the average error. Many neural network
 algorithms include threshold criteria that end the training if there
-isn’t sufficient timely progress. Around <span class="math inline">\(15,000\)</span> epochs the error begins to change
-quickly, eventually reaching a plateau with an error close to <span class="math inline">\(0\)</span>. The final trained network is able to
-predict correctly each test sample’s expected output of <span class="math inline">\(0\)</span> or <span class="math inline">\(1\)</span>. Network designs that are too simple,
+isn’t sufficient timely progress. Around <span class="math inline">\(15,000\)</span> epochs, however, the error begins
+to change quickly, eventually reaching a plateau with an error close to
+<span class="math inline">\(0\)</span>. The final trained network is
+able to predict correctly each test sample’s expected output of <span class="math inline">\(0\)</span> or <span class="math inline">\(1\)</span>. Network designs that are too simple,
 that overlook important features of the inputs, and for which training
 is too short can lead to undertraining.</p>
 </div>
@@ -35,7 +36,7 @@ is too short can lead to undertraining.</p>
 <p>There are many variables to consider when designing a neural network.
 Some variables are fixed by the system, such as the two inputs and one
 output for the XOR logic gate’s truth table. In other cases the user
-must decide on what inputs and outputs are relevant; for example, the
+must decide which inputs and outputs are relevant; for example, the
 <code>iris</code> data set—a data set used in many machine learning
 studies—provides information on 50 samples each of three species of
 iris: <em>setosa</em>, <em>versicolor</em>, and <em>virginica</em>. For
